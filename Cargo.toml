@@ -22,3 +22,6 @@ exit = "deny"
 as_conversions = "deny"
 
 [dependencies]
+
+[dev-dependencies]
+test-files = "0.1.2"
