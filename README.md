@@ -39,10 +39,16 @@ Run with release optimisations:
 cargo run --release --bin day01
 ```
 
-Run tests for a specific day:
+Run tests in the Day 01 binary:
 
 ```bash
 cargo test --bin day01
+```
+
+Run library tests for shared helpers in `src/lib.rs`:
+
+```bash
+cargo test --lib
 ```
 
 Run all tests:
